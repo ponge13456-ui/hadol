@@ -1,0 +1,5 @@
+{
+  "name": "Influencer Promotion Web App – Backend Core",
+  "description": "A comprehensive backend logic layer for an influencer promotion platform, featuring role-based access, authentication, video management, and promotional spin logic.",
+  "requestFramePermissions": []
+}
